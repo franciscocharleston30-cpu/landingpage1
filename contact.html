@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - T'boli Tourism</title>
+    <link rel="stylesheet" href="nav-styles.css">
+    <link rel="stylesheet" href="contact.css">
+    <script src="nav.js" defer></script>
+</head>
+<body>
+    <header class="main-header">
+        <nav class="nav-container">
+            <a href="index.html" class="nav-brand">
+                <img src="images/tboli-logo.png" alt="T'boli Tourism Logo" class="nav-logo">
+            </a>
+            
+            <div class="nav-right">
+                <ul class="nav-links">
+                    <li><a href="index.html">HOME</a></li>
+                    <li><a href="attractions.html">ATTRACTIONS</a></li>
+                    <li><a href="culture.html">CULTURE</a></li>
+                    <li><a href="events.html">EVENTS</a></li>
+                    <li><a href="contact.html">CONTACT</a></li>
+                </ul>
+
+                <div class="nav-controls">
+                    <select class="language-selector" aria-label="Select Language">
+                        <option value="en">EN</option>
+                        <option value="fil">FIL</option>
+                        <option value="tboli">T'BOLI</option>
+                    </select>
+
+                    <div class="search-box">
+                        <input type="search" placeholder="Search..." aria-label="Search">
+                        <button type="button" class="search-button" aria-label="Submit search">
+                            <img src="images/search-icon.svg" alt="" class="search-icon">
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="contact-main">
+        <section class="hero-section">
+            <div class="hero-content">
+                <h1>Get in Touch</h1>
+                <p>We're here to help plan your T'boli experience</p>
+            </div>
+        </section>
+
+        <div class="contact-container">
+            <section class="contact-info">
+                <h2>Tourism Office</h2>
+                <div class="info-grid">
+                    <div class="info-card">
+                        <i class="icon-location"></i>
+                        <h3>Address</h3>
+                        <p>T'boli Tourism Office<br>Lake Sebu, South Cotabato<br>Philippines</p>
+                    </div>
+                    <div class="info-card">
+                        <i class="icon-phone"></i>
+                        <h3>Phone</h3>
+                        <p>(083) 237-1234<br>(083) 237-1235</p>
+                    </div>
+                    <div class="info-card">
+                        <i class="icon-email"></i>
+                        <h3>Email</h3>
+                        <p>tourism@tboli.gov.ph<br>info@tbolitourism.gov.ph</p>
+                    </div>
+                    <div class="info-card">
+                        <i class="icon-clock"></i>
+                        <h3>Office Hours</h3>
+                        <p>Monday - Friday: 8:00 AM - 5:00 PM<br>Saturday: 9:00 AM - 1:00 PM</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="contact-form-section">
+                <h2>Send us a Message</h2>
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="subject">Subject</label>
+                        <input type="text" id="subject" name="subject" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn-submit">Send Message</button>
+                </form>
+            </section>
+
+            <section class="map-section">
+                <h2>Find Us</h2>
+                <div class="map-container">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3959.7123!2d124.7123!3d6.2123!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNsKwMTInMTIuMyJOIDEyNMKwNDInMTIuMyJF!5e0!3m2!1sen!2sph!4v1234567890"
+                        width="100%"
+                        height="450"
+                        style="border:0;"
+                        allowfullscreen=""
+                        loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </section>
+
+            <section class="faq-section">
+                <h2>Frequently Asked Questions</h2>
+                <div class="faq-grid">
+                    <details class="faq-item">
+                        <summary>What's the best time to visit T'boli?</summary>
+                        <p>The best time to visit T'boli is during the dry season from December to May. This period offers ideal weather conditions for outdoor activities and cultural festivals.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>How do I get to T'boli?</summary>
+                        <p>You can reach T'boli via General Santos City Airport, followed by a scenic 2-hour drive. We can arrange transportation services for your convenience.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Are guided tours available?</summary>
+                        <p>Yes, we offer various guided tours led by local experts. These range from cultural tours to adventure experiences and can be customized to your preferences.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>What accommodations are available?</summary>
+                        <p>T'boli offers a range of accommodations from traditional homestays to modern resorts. All options provide authentic cultural experiences while ensuring comfort.</p>
+                    </details>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="main-footer">
+        <!-- Footer will be loaded dynamically -->
+    </footer>
+</body>
+</html>

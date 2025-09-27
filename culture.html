@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Culture - T'boli Tourism</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Open+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/common.css">
+    <link rel="stylesheet" href="css/navigation.css">
+    <link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav-container">
+            <div class="nav-brand">
+                <img src="images/logo.png" alt="T'boli Tourism Logo">
+                <h1 class="brand-name">T'boli Tourism</h1>
+            </div>
+            
+            <button class="hamburger" aria-label="Toggle navigation">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+            
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="attractions.html" class="nav-link">Attractions</a></li>
+                <li><a href="culture.html" class="nav-link active">Culture</a></li>
+                <li><a href="events.html" class="nav-link">Events</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="page-hero" style="background-image: url('images/culture-hero.jpg')">
+            <div class="hero-content">
+                <h1>Experience T'boli Culture</h1>
+                <p>Immerse yourself in our rich traditions and heritage</p>
+            </div>
+        </section>
+
+        <!-- Timeline Section -->
+        <section class="timeline-section section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>T'boli History</h2>
+                    <p>Journey through time and discover our heritage</p>
+                </div>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-content">
+                            <h3>Ancient Origins</h3>
+                            <p>The T'boli people's ancestral beginnings in South Cotabato.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-content">
+                            <h3>Cultural Development</h3>
+                            <p>Evolution of T'boli arts, music, and traditions.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-content">
+                            <h3>Modern Era</h3>
+                            <p>Preserving traditions while embracing progress.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Traditional Arts Section -->
+        <section class="arts-section section" style="background-color: var(--color-surface)">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Traditional Arts</h2>
+                    <p>Discover the artistic heritage of T'boli</p>
+                </div>
+                <div class="arts-grid grid-3">
+                    <div class="art-card card">
+                        <img src="images/tnalak-weaving.jpg" alt="T'nalak Weaving" class="card-image">
+                        <div class="card-content">
+                            <h3>T'nalak Weaving</h3>
+                            <p>Sacred traditional cloth woven with intricate patterns inspired by dreams.</p>
+                            <button class="btn btn-primary" onclick="playVideo('tnalak-weaving')">Watch Process</button>
+                        </div>
+                    </div>
+                    <div class="art-card card">
+                        <img src="images/brass-casting.jpg" alt="Brass Casting" class="card-image">
+                        <div class="card-content">
+                            <h3>Brass Casting</h3>
+                            <p>Ancient technique of creating ornate brass accessories and instruments.</p>
+                            <button class="btn btn-primary" onclick="playVideo('brass-casting')">Watch Process</button>
+                        </div>
+                    </div>
+                    <div class="art-card card">
+                        <img src="images/beadwork.jpg" alt="Traditional Beadwork" class="card-image">
+                        <div class="card-content">
+                            <h3>Beadwork</h3>
+                            <p>Colorful and intricate beadwork used in traditional costumes.</p>
+                            <button class="btn btn-primary" onclick="playVideo('beadwork')">Watch Process</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Music and Dance Section -->
+        <section class="music-dance-section section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Music & Dance</h2>
+                    <p>Experience the rhythms of T'boli</p>
+                </div>
+                <div class="music-dance-grid grid-2">
+                    <div class="media-card">
+                        <div class="video-container">
+                            <img src="images/traditional-music.jpg" alt="Traditional Music" class="preview-image">
+                            <button class="play-btn" onclick="playVideo('traditional-music')">
+                                <i class="fas fa-play"></i>
+                            </button>
+                        </div>
+                        <div class="media-content">
+                            <h3>Traditional Music</h3>
+                            <p>Ancient melodies played on traditional instruments like the K'lintang and Hegelung.</p>
+                        </div>
+                    </div>
+                    <div class="media-card">
+                        <div class="video-container">
+                            <img src="images/traditional-dance.jpg" alt="Traditional Dance" class="preview-image">
+                            <button class="play-btn" onclick="playVideo('traditional-dance')">
+                                <i class="fas fa-play"></i>
+                            </button>
+                        </div>
+                        <div class="media-content">
+                            <h3>Traditional Dance</h3>
+                            <p>Graceful movements telling stories of T'boli life and legends.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Artisan Profiles -->
+        <section class="artisans-section section" style="background-color: var(--color-surface)">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Meet Our Artisans</h2>
+                    <p>The masters keeping our traditions alive</p>
+                </div>
+                <div class="artisans-grid grid-3">
+                    <div class="artisan-card card">
+                        <img src="images/weaver-profile.jpg" alt="Master Weaver" class="card-image">
+                        <div class="card-content">
+                            <h3>Maria Santos</h3>
+                            <p class="artisan-title">Master T'nalak Weaver</p>
+                            <p>Creating intricate T'nalak designs for over 40 years.</p>
+                            <button class="btn btn-secondary">Read Story</button>
+                        </div>
+                    </div>
+                    <div class="artisan-card card">
+                        <img src="images/musician-profile.jpg" alt="Traditional Musician" class="card-image">
+                        <div class="card-content">
+                            <h3>Juan dela Cruz</h3>
+                            <p class="artisan-title">K'lintang Master</p>
+                            <p>Preserving traditional T'boli music through generations.</p>
+                            <button class="btn btn-secondary">Read Story</button>
+                        </div>
+                    </div>
+                    <div class="artisan-card card">
+                        <img src="images/craftsman-profile.jpg" alt="Master Craftsman" class="card-image">
+                        <div class="card-content">
+                            <h3>Pedro Reyes</h3>
+                            <p class="artisan-title">Brass Craftsman</p>
+                            <p>Expert in traditional brass casting techniques.</p>
+                            <button class="btn btn-secondary">Read Story</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Cultural Calendar -->
+        <section class="calendar-section section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Cultural Calendar</h2>
+                    <p>Join us in celebrating our traditions</p>
+                </div>
+                <div class="calendar-grid">
+                    <!-- Calendar entries will be dynamically populated -->
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-section">
+                    <h4>About T'boli Tourism</h4>
+                    <p>Discover the enchanting beauty and rich cultural heritage of T'boli, South Cotabato.</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="attractions.html">Attractions</a></li>
+                        <li><a href="culture.html">Culture</a></li>
+                        <li><a href="events.html">Events</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Contact Us</h4>
+                    <ul class="footer-links">
+                        <li><i class="fas fa-envelope"></i> tourism@tboli.gov.ph</li>
+                        <li><i class="fas fa-phone"></i> (083) 237-1234</li>
+                        <li><i class="fas fa-map-marker-alt"></i> T'boli Municipal Hall, South Cotabato</li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 T'boli Tourism. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/main.js"></script>
+    <script src="js/culture.js"></script>
+</body>
+</html>

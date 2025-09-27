@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Attractions - T'boli Tourism</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Open+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <!-- Lightbox CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lightbox2@2.11.3/dist/css/lightbox.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/common.css">
+    <link rel="stylesheet" href="css/navigation.css">
+    <link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav-container">
+            <div class="nav-brand">
+                <img src="images/logo.png" alt="T'boli Tourism Logo">
+                <h1 class="brand-name">T'boli Tourism</h1>
+            </div>
+            
+            <button class="hamburger" aria-label="Toggle navigation">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+            
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="attractions.html" class="nav-link active">Attractions</a></li>
+                <li><a href="culture.html" class="nav-link">Culture</a></li>
+                <li><a href="events.html" class="nav-link">Events</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="page-hero" style="background-image: url('images/attractions-hero.jpg')">
+            <div class="hero-content">
+                <h1>Discover T'boli's Natural Wonders</h1>
+                <p>Explore breathtaking landscapes and unforgettable destinations</p>
+            </div>
+        </section>
+
+        <!-- Filters Section -->
+        <section class="filters-section">
+            <div class="container">
+                <div class="filters-wrapper">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="lakes">Lakes</button>
+                    <button class="filter-btn" data-filter="waterfalls">Waterfalls</button>
+                    <button class="filter-btn" data-filter="caves">Caves</button>
+                    <button class="filter-btn" data-filter="mountains">Mountains</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Attractions Gallery -->
+        <section class="attractions-gallery section">
+            <div class="container">
+                <div class="gallery-grid">
+                    <!-- Lake Holon -->
+                    <div class="gallery-item" data-category="lakes">
+                        <div class="card">
+                            <a href="images/lake-holon-lg.jpg" data-lightbox="attractions" data-title="Lake Holon - The Crown Jewel of the South">
+                                <img src="images/lake-holon.jpg" alt="Lake Holon" class="card-image">
+                            </a>
+                            <div class="card-content">
+                                <h3>Lake Holon</h3>
+                                <p>A pristine crater lake offering breathtaking views and camping experiences.</p>
+                                <div class="attraction-details">
+                                    <span><i class="fas fa-map-marker-alt"></i> Location: Mt. Melibengoy</span>
+                                    <span><i class="fas fa-clock"></i> Best time: 6AM - 4PM</span>
+                                </div>
+                                <button class="btn btn-primary" onclick="openVirtualTour('lake-holon')">Virtual Tour</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Hidak Falls -->
+                    <div class="gallery-item" data-category="waterfalls">
+                        <div class="card">
+                            <a href="images/hidak-falls-lg.jpg" data-lightbox="attractions" data-title="Hidak Falls - Nature's Hidden Gem">
+                                <img src="images/hidak-falls.jpg" alt="Hidak Falls" class="card-image">
+                            </a>
+                            <div class="card-content">
+                                <h3>Hidak Falls</h3>
+                                <p>A stunning cascade surrounded by lush tropical vegetation.</p>
+                                <div class="attraction-details">
+                                    <span><i class="fas fa-map-marker-alt"></i> Location: Barangay Hidak</span>
+                                    <span><i class="fas fa-clock"></i> Best time: 8AM - 5PM</span>
+                                </div>
+                                <button class="btn btn-primary" onclick="openVirtualTour('hidak-falls')">Virtual Tour</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Bakngeb Cave -->
+                    <div class="gallery-item" data-category="caves">
+                        <div class="card">
+                            <a href="images/bakngeb-cave-lg.jpg" data-lightbox="attractions" data-title="Bakngeb River Cave - Underground Wonder">
+                                <img src="images/bakngeb-cave.jpg" alt="Bakngeb River Cave" class="card-image">
+                            </a>
+                            <div class="card-content">
+                                <h3>Bakngeb River Cave</h3>
+                                <p>An underground river system with impressive rock formations.</p>
+                                <div class="attraction-details">
+                                    <span><i class="fas fa-map-marker-alt"></i> Location: Barangay Laconon</span>
+                                    <span><i class="fas fa-clock"></i> Best time: 9AM - 3PM</span>
+                                </div>
+                                <button class="btn btn-primary" onclick="openVirtualTour('bakngeb-cave')">Virtual Tour</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Interactive Map -->
+        <section class="map-section section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Explore T'boli</h2>
+                    <p>Find your way to our amazing attractions</p>
+                </div>
+                <div class="map-wrapper">
+                    <div id="attractions-map"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Booking Section -->
+        <section class="booking-section section" style="background-color: var(--color-surface)">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Plan Your Visit</h2>
+                    <p>Book tours and accommodations</p>
+                </div>
+                <div class="booking-grid">
+                    <div class="booking-card">
+                        <h3>Lake Holon Trek</h3>
+                        <ul class="booking-details">
+                            <li><i class="fas fa-clock"></i> Duration: 2 days</li>
+                            <li><i class="fas fa-user-friends"></i> Group size: 5-15</li>
+                            <li><i class="fas fa-tag"></i> From ₱2,500/person</li>
+                        </ul>
+                        <button class="btn btn-primary">Book Now</button>
+                    </div>
+                    <div class="booking-card">
+                        <h3>Cave Adventure</h3>
+                        <ul class="booking-details">
+                            <li><i class="fas fa-clock"></i> Duration: 4 hours</li>
+                            <li><i class="fas fa-user-friends"></i> Group size: 2-8</li>
+                            <li><i class="fas fa-tag"></i> From ₱1,500/person</li>
+                        </ul>
+                        <button class="btn btn-primary">Book Now</button>
+                    </div>
+                    <div class="booking-card">
+                        <h3>Waterfalls Tour</h3>
+                        <ul class="booking-details">
+                            <li><i class="fas fa-clock"></i> Duration: 6 hours</li>
+                            <li><i class="fas fa-user-friends"></i> Group size: 4-12</li>
+                            <li><i class="fas fa-tag"></i> From ₱1,800/person</li>
+                        </ul>
+                        <button class="btn btn-primary">Book Now</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-section">
+                    <h4>About T'boli Tourism</h4>
+                    <p>Discover the enchanting beauty and rich cultural heritage of T'boli, South Cotabato.</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="attractions.html">Attractions</a></li>
+                        <li><a href="culture.html">Culture</a></li>
+                        <li><a href="events.html">Events</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Contact Us</h4>
+                    <ul class="footer-links">
+                        <li><i class="fas fa-envelope"></i> tourism@tboli.gov.ph</li>
+                        <li><i class="fas fa-phone"></i> (083) 237-1234</li>
+                        <li><i class="fas fa-map-marker-alt"></i> T'boli Municipal Hall, South Cotabato</li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 T'boli Tourism. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/lightbox2@2.11.3/dist/js/lightbox.min.js"></script>
+    <script src="https://maps.googleapis.com/maps/api/js?key=YOUR_API_KEY"></script>
+    <script src="js/main.js"></script>
+    <script src="js/attractions.js"></script>
+</body>
+</html>

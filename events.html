@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>T'boli Events & Festivals</title>
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/common.css">
+    <link rel="stylesheet" href="css/navigation.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="events.css">
+    <script src="js/main.js" defer></script>
+    <script src="events.js" defer></script>
+</head>
+<body>
+    <header class="main-header">
+        <!-- Navigation will be loaded dynamically -->
+    </header>
+
+    <main class="events-main">
+        <section class="hero-section">
+            <div class="hero-content">
+                <h1>Experience T'boli Events & Festivals</h1>
+                <p>Immerse yourself in the vibrant celebrations of our cultural heritage</p>
+            </div>
+        </section>
+
+        <section class="featured-events">
+            <h2>Featured Events</h2>
+            <div class="events-grid">
+                <article class="event-card">
+                    <div class="event-image">
+                        <img src="images/helobung-festival.jpg" alt="Helobung Festival">
+                        <div class="event-date">
+                            <span class="month">OCT</span>
+                            <span class="day">15</span>
+                        </div>
+                    </div>
+                    <div class="event-content">
+                        <h3>Helobung Festival</h3>
+                        <p class="event-description">Annual celebration of T'boli culture featuring traditional music, dance, and crafts.</p>
+                        <div class="event-details">
+                            <span class="event-location"><i class="icon-location"></i>Lake Sebu</span>
+                            <span class="event-time"><i class="icon-time"></i>9:00 AM - 6:00 PM</span>
+                        </div>
+                        <button class="btn-book">Book Now</button>
+                    </div>
+                </article>
+                <!-- More event cards will be loaded dynamically -->
+            </div>
+        </section>
+
+        <section class="event-calendar">
+            <h2>Upcoming Events</h2>
+            <div class="calendar-container">
+                <div class="calendar-header">
+                    <button class="btn-prev-month">&lt;</button>
+                    <h3 class="current-month">October 2023</h3>
+                    <button class="btn-next-month">&gt;</button>
+                </div>
+                <div class="calendar-grid">
+                    <!-- Calendar will be populated dynamically -->
+                </div>
+            </div>
+        </section>
+
+        <section class="past-events">
+            <h2>Event Gallery</h2>
+            <div class="gallery-grid">
+                <!-- Gallery items will be loaded dynamically -->
+            </div>
+        </section>
+
+        <section class="event-categories">
+            <h2>Browse by Category</h2>
+            <div class="category-filters">
+                <button class="category-btn active" data-category="all">All</button>
+                <button class="category-btn" data-category="festivals">Festivals</button>
+                <button class="category-btn" data-category="workshops">Workshops</button>
+                <button class="category-btn" data-category="exhibitions">Exhibitions</button>
+                <button class="category-btn" data-category="performances">Performances</button>
+            </div>
+            <div class="filtered-events">
+                <!-- Filtered events will be loaded dynamically -->
+            </div>
+        </section>
+
+        <section class="newsletter-signup">
+            <div class="newsletter-content">
+                <h2>Stay Updated</h2>
+                <p>Subscribe to our newsletter for the latest events and cultural celebrations</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Enter your email" required>
+                    <button type="submit" class="btn-subscribe">Subscribe</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <!-- Footer will be loaded dynamically -->
+    </footer>
+</body>
+</html>
